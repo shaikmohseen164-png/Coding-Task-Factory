@@ -1,0 +1,6 @@
+{
+  "name": "Coding Task Factory",
+  "description": "Prototype submission portal for the Coding Task Factory challenge with live validation, character limits, and PDF solution deck upload.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
